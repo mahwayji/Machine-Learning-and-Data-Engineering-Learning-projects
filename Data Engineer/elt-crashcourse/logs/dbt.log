@@ -1,0 +1,73 @@
+[0m11:52:48.402985 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x726793ec19d0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x72679339f8c0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x726793b0b080>]}
+
+
+============================== 11:52:48.405424 | 363e7067-f617-450d-9cd0-87723cec0174 ==============================
+[0m11:52:48.405424 [info ] [MainThread]: Running with dbt=1.10.13
+[0m11:52:48.405990 [debug] [MainThread]: running dbt with arguments {'profiles_dir': '/home/mahwayji/.dbt', 'use_colors': 'True', 'quiet': 'False', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'send_anonymous_usage_stats': 'True', 'warn_error': 'None', 'target_path': 'None', 'log_cache_events': 'False', 'log_format': 'default', 'debug': 'False', 'indirect_selection': 'eager', 'cache_selected_only': 'False', 'log_path': 'logs', 'use_experimental_parser': 'False', 'partial_parse': 'True', 'fail_fast': 'False', 'write_json': 'True', 'no_print': 'None', 'version_check': 'True', 'empty': 'None', 'printer_width': '80', 'introspect': 'True', 'static_parser': 'True', 'invocation_command': 'dbt init'}
+[0m11:52:48.412008 [info ] [MainThread]: Creating dbt configuration folder at /home/mahwayji/.dbt
+[0m11:53:04.341595 [debug] [MainThread]: Starter project path: /home/mahwayji/storage/kmutt pro/Data Engineer/elt/.venv/lib/python3.12/site-packages/dbt/include/starter_project
+[0m11:53:04.350369 [info ] [MainThread]: 
+Your new dbt project "custom_postgres" was created!
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m11:53:04.352152 [info ] [MainThread]: Setting up your profile.
+[0m11:54:12.603121 [info ] [MainThread]: Profile custom_postgres written to /home/mahwayji/.dbt/profiles.yml using target's profile_template.yml and your supplied values. Run 'dbt debug' to validate the connection.
+[0m11:54:12.606718 [debug] [MainThread]: Resource report: {"command_name": "init", "command_success": true, "command_wall_clock_time": 84.24709, "process_in_blocks": "304", "process_kernel_time": 0.111883, "process_mem_max_rss": "102660", "process_out_blocks": "88", "process_user_time": 1.349599}
+[0m11:54:12.608852 [debug] [MainThread]: Command `dbt init` succeeded at 11:54:12.608399 after 84.25 seconds
+[0m11:54:12.610689 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x726797f9bb90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x726792f75730>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x72679677d190>]}
+[0m11:54:12.612987 [debug] [MainThread]: Flushing usage events
+[0m11:54:14.295846 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m12:01:36.908996 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x73b2f7b40ec0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x73b2f7f3e9c0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x73b2f7a529c0>]}
+
+
+============================== 12:01:36.911242 | bdc642ec-1409-454f-9591-9aefac47be30 ==============================
+[0m12:01:36.911242 [info ] [MainThread]: Running with dbt=1.10.13
+[0m12:01:36.911893 [debug] [MainThread]: running dbt with arguments {'quiet': 'False', 'printer_width': '80', 'log_path': 'logs', 'invocation_command': 'dbt init', 'use_experimental_parser': 'False', 'partial_parse': 'True', 'indirect_selection': 'eager', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'static_parser': 'True', 'debug': 'False', 'write_json': 'True', 'fail_fast': 'False', 'log_cache_events': 'False', 'send_anonymous_usage_stats': 'True', 'warn_error': 'None', 'version_check': 'True', 'use_colors': 'True', 'no_print': 'None', 'profiles_dir': '/home/mahwayji/.dbt', 'log_format': 'default', 'empty': 'None', 'introspect': 'True', 'cache_selected_only': 'False'}
+[0m12:01:46.516721 [info ] [MainThread]: A project called custom_postgres already exists here.
+[0m12:01:46.520802 [debug] [MainThread]: Resource report: {"command_name": "init", "command_success": true, "command_wall_clock_time": 9.654903, "process_in_blocks": "80", "process_kernel_time": 0.079948, "process_mem_max_rss": "98788", "process_out_blocks": "24", "process_user_time": 1.106293}
+[0m12:01:46.522942 [debug] [MainThread]: Command `dbt init` succeeded at 12:01:46.522451 after 9.66 seconds
+[0m12:01:46.524709 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x73b2f738af00>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x73b2f78c6c60>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x73b2f77ca330>]}
+[0m12:01:46.526561 [debug] [MainThread]: Flushing usage events
+[0m12:01:47.966236 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m12:02:02.811095 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7600cf83db80>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7600d0014560>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7600cf878140>]}
+
+
+============================== 12:02:02.813486 | edf64ab7-21e2-4cab-9155-135ed02bd824 ==============================
+[0m12:02:02.813486 [info ] [MainThread]: Running with dbt=1.10.13
+[0m12:02:02.814165 [debug] [MainThread]: running dbt with arguments {'log_path': 'logs', 'send_anonymous_usage_stats': 'True', 'warn_error': 'None', 'debug': 'False', 'partial_parse': 'True', 'quiet': 'False', 'invocation_command': 'dbt init', 'version_check': 'True', 'introspect': 'True', 'empty': 'None', 'target_path': 'None', 'indirect_selection': 'eager', 'profiles_dir': '/home/mahwayji/.dbt', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'fail_fast': 'False', 'cache_selected_only': 'False', 'log_format': 'default', 'use_experimental_parser': 'False', 'use_colors': 'True', 'static_parser': 'True', 'log_cache_events': 'False', 'write_json': 'True', 'printer_width': '80', 'no_print': 'None'}
+[0m12:02:06.404764 [debug] [MainThread]: Starter project path: /home/mahwayji/storage/kmutt pro/Data Engineer/elt/.venv/lib/python3.12/site-packages/dbt/include/starter_project
+[0m12:02:06.407827 [info ] [MainThread]: 
+Your new dbt project "custom_postgres" was created!
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m12:02:06.408363 [info ] [MainThread]: Setting up your profile.
+[0m12:03:02.066091 [info ] [MainThread]: Profile custom_postgres written to /home/mahwayji/.dbt/profiles.yml using target's profile_template.yml and your supplied values. Run 'dbt debug' to validate the connection.
+[0m12:03:02.069855 [debug] [MainThread]: Resource report: {"command_name": "init", "command_success": true, "command_wall_clock_time": 59.30096, "process_in_blocks": "32", "process_kernel_time": 0.111832, "process_mem_max_rss": "102604", "process_out_blocks": "72", "process_user_time": 1.352972}
+[0m12:03:02.071971 [debug] [MainThread]: Command `dbt init` succeeded at 12:03:02.071532 after 59.30 seconds
+[0m12:03:02.073898 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7600cf51fec0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7600cf9cb410>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7600cf00db50>]}
+[0m12:03:02.075827 [debug] [MainThread]: Flushing usage events
+[0m12:03:03.550420 [debug] [MainThread]: An error was encountered while trying to flush usage events
